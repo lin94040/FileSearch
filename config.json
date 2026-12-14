@@ -1,0 +1,20 @@
+{
+  "port": 8765,
+  "allow_lan": true,
+  "dirs": [
+    {
+      "path": "C:\\Users\\lin\\Desktop",
+      "lan_access": true
+    },
+    {
+      "path": "C:\\Users\\lin\\Documents",
+      "lan_access": true
+    },
+    {
+      "path": "C:\\Users\\lin\\Downloads",
+      "lan_access": true
+    }
+  ],
+  "search_hidden": true,
+  "page_size": 12
+}
